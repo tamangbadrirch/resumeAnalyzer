@@ -15,7 +15,7 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:3000",  # Local development
         "https://*.vercel.app",   # Vercel deployments
-        "https://resume-analyzer-xyz.vercel.app"  # Replace with your actual Vercel URL
+        "https://resumeanalyzerbt.vercel.app"  # Replace with your actual Vercel URL
     ],
     allow_credentials=True,
     allow_methods=["*"],
